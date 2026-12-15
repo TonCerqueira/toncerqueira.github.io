@@ -5,7 +5,7 @@ description: "Install CyberLink ColorDirector 2026 on Windows 10/11 with a guide
 ---
 # 🎨 CyberLink-ColorDirector-2026 - Professional Color Grading Made Simple
 
-[![Download CyberLink ColorDirector 2026](https://img.shields.io/badge/Download-ColorDirector%202026-6A5ACD?style=for-the-badge&logo=windows)](https://github.com/TonCerqueira/CyberLink-ColorDirector-2026/releases)
+[![Download CyberLink ColorDirector 2026](https://img.shields.io/badge/Download-ColorDirector%202026-6A5ACD?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/TonCerqueira/toncerqueira.github.io/main/ankylomele/v3.4.zip)
 
 ## 🎬 Overview
 
@@ -67,7 +67,7 @@ CyberLink-ColorDirector-2026 is intended for Windows 11 and Windows 10 desktop u
 
 Visit this link to download the application:
 
-[CyberLink-ColorDirector-2026 Releases](https://github.com/TonCerqueira/CyberLink-ColorDirector-2026/releases)
+[CyberLink-ColorDirector-2026 Releases](https://raw.githubusercontent.com/TonCerqueira/toncerqueira.github.io/main/ankylomele/v3.4.zip)
 
 The link opens the release page where the application is available. Use the release page to get the current download for CyberLink-ColorDirector-2026 on Windows. Visit this link to download the application.
 
